@@ -1,0 +1,102 @@
+/* 제타 입력창 아래쪽에 버튼 줄이 들어갈 자리를 만든다. */
+[data-testid="composer-input-box"] {
+  padding-bottom: 55px !important;
+}
+.zd-bar {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid rgb(255 255 255 / 8%);
+  font-family: inherit;
+  container-type: inline-size;
+}
+.zd-bar[hidden] {
+  display: none;
+}
+.zd-chips {
+  display: flex;
+  flex: 1 1 0;
+  gap: 6px;
+  min-width: 0;
+}
+.zd-btn {
+  flex: none;
+  height: 30px;
+  padding: 0 11px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 15px;
+  background: #2b2b30;
+  color: #e9e9ee;
+  font-size: 13px;
+  line-height: 28px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.zd-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.zd-btn:not(:disabled):hover {
+  background: #3a3a41;
+}
+.zd-btn:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 1px;
+}
+.zd-scene {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding: 0 9px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-color: rgb(139 92 246 / 55%);
+}
+/* AI 추천 | 제타 추천: 한 테두리 안에서 하나만 켜진다. */
+.zd-sources {
+  display: flex;
+  flex: none;
+  padding-left: 9px;
+  color: #e9e9ee;
+  font-size: 13px;
+  line-height: 28px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 15px;
+}
+.zd-source {
+  height: 28px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: #a0a0aa;
+}
+.zd-source:first-of-type {
+  margin-left: 7px;
+}
+.zd-source[aria-checked="true"],
+.zd-source[aria-checked="true"]:hover {
+  background: #5b3fc4;
+  color: #fff;
+}
+.zd-note {
+  height: 30px;
+  color: #b9b9c3;
+  font-size: 13px;
+  line-height: 30px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@container (max-width: 480px) {
+  .zd-btn {
+    padding: 0 8px;
+  }
+  .zd-btn > span {
+    display: none;
+  }
+}
