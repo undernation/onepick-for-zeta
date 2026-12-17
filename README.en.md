@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="docs/banner.en.png" width="1280" alt="OnePick for zeta — 3 long replies → 3 short names with number keys">
+</p>
+
+<div align="center">
+
 [한국어](README.md) · **English** · [日本語](README.ja.md)
 
-# <img src="icons/128.png" width="32" align="top" alt=""> OnePick for zeta
+</div>
 
 A Chrome extension that lets you **pick a reply in zeta with one number key**, without reading every long suggestion.
 
@@ -27,11 +33,11 @@ The extension's text is in Korean, and it works on the Korean version of zeta.
 
 | Key | What it does |
 | --- | --- |
-| **1 · 2 · 3** | Put that suggestion in the message box. Press another number to switch. |
-| **Enter** | Send |
-| **Tab** | Accept the suggestion previewed in gray |
-| **4** | Get new AI suggestions |
-| **5** | Switch between zeta suggestions and AI suggestions |
+| <kbd>1 · 2 · 3</kbd> | Put that suggestion in the message box. Press another number to switch. |
+| <kbd>Enter</kbd> | Send |
+| <kbd>Tab</kbd> | Accept the suggestion previewed in gray |
+| <kbd>4</kbd> | Get new AI suggestions |
+| <kbd>5</kbd> | Switch between zeta suggestions and AI suggestions |
 
 - **zeta suggestions (제타 추천)**: shortens zeta's three suggested replies into short names. Picking one inserts the full original text.
 - **AI suggestions (AI 추천)**: the AI writes three new scenes that continue the chat.
@@ -43,7 +49,8 @@ The extension's text is in Korean, and it works on the Korean version of zeta.
 - zeta suggestions send the three suggested replies, and AI suggestions send up to 20 recent messages, to the Anthropic API through the suggestion server.
 - The server does not store chats. To count daily usage, it keeps a scrambled form of your IP address for that day only.
 
-## Code
+<details>
+<summary><b>Code</b></summary>
 
 ```text
 Extension → suggestion server (holds the API key, limits usage) → Claude Haiku 5.5
@@ -59,3 +66,5 @@ Extension → suggestion server (holds the API key, limits usage) → Claude Hai
 | `server/` | Suggestion server (FastAPI). [How to run your own](server/README.md) (Korean) |
 
 Run the tests with `node --test`.
+
+</details>
