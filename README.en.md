@@ -64,7 +64,7 @@ The extension's text is in Korean, and it works on the Korean version of zeta.
 
 ```mermaid
 flowchart LR
-  A["🧩 Extension"] --> B["☁️ Suggestion server<br/>holds the API key · limits usage"] --> C["✨ Claude Haiku 5.5"]
+  A["🧩 Extension"] --> B["☁️ Suggestion server<br/>holds the API key<br/>limits usage"] --> C["✨ Claude<br/>Haiku 5.5"]
   style A fill:#6d28d9,stroke:#6d28d9,color:#fff
   style B fill:#db2777,stroke:#db2777,color:#fff
   style C fill:#c2410c,stroke:#c2410c,color:#fff

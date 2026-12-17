@@ -63,7 +63,7 @@
 
 ```mermaid
 flowchart LR
-  A["🧩 익스텐션"] --> B["☁️ 추천 서버<br/>API 키 보관 · 횟수 제한"] --> C["✨ Claude Haiku 5.5"]
+  A["🧩 익스텐션"] --> B["☁️ 추천 서버<br/>API 키 보관<br/>횟수 제한"] --> C["✨ Claude<br/>Haiku 5.5"]
   style A fill:#6d28d9,stroke:#6d28d9,color:#fff
   style B fill:#db2777,stroke:#db2777,color:#fff
   style C fill:#c2410c,stroke:#c2410c,color:#fff

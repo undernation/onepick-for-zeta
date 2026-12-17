@@ -64,7 +64,7 @@ zetaの長いおすすめ返信を全部読まなくても、**数字キーひ�
 
 ```mermaid
 flowchart LR
-  A["🧩 拡張機能"] --> B["☁️ おすすめサーバー<br/>APIキーの保管 · 回数制限"] --> C["✨ Claude Haiku 5.5"]
+  A["🧩 拡張機能"] --> B["☁️ おすすめサーバー<br/>APIキーの保管<br/>回数制限"] --> C["✨ Claude<br/>Haiku 5.5"]
   style A fill:#6d28d9,stroke:#6d28d9,color:#fff
   style B fill:#db2777,stroke:#db2777,color:#fff
   style C fill:#c2410c,stroke:#c2410c,color:#fff
