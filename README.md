@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.ko.png" width="1280" alt="원픽 for zeta: 긴 답장 3개를 짧은 이름 3개로 줄여 숫자로 고르기">
+  <img src="docs/cover.ko.png" width="1280" alt="원픽 for zeta: 긴 답장 3개를 짧은 이름 3개로 줄여 숫자로 고르기">
 </p>
 
 <p align="center">
@@ -61,13 +61,9 @@
 
 ## 🛠️ 코드
 
-```mermaid
-flowchart LR
-  A["🧩 익스텐션"] --> B["☁️ 추천 서버<br/>API 키 보관<br/>횟수 제한"] --> C["✨ Claude<br/>Haiku 5.5"]
-  style A fill:#6d28d9,stroke:#6d28d9,color:#fff
-  style B fill:#db2777,stroke:#db2777,color:#fff
-  style C fill:#c2410c,stroke:#c2410c,color:#fff
-```
+<p align="center">
+  <img src="docs/flow.ko.png" width="1280" alt="익스텐션 → 추천 서버(API 키 보관, 횟수 제한) → Claude Haiku 5.5">
+</p>
 
 <details>
 <summary><b>파일별 역할</b></summary>

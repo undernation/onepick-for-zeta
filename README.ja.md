@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.ja.png" width="1280" alt="OnePick for zeta: 長い返信3つを短い名前3つにして数字で選ぶ">
+  <img src="docs/cover.ja.png" width="1280" alt="OnePick for zeta: 長い返信3つを短い名前3つにして数字で選ぶ">
 </p>
 
 <p align="center">
@@ -62,13 +62,9 @@ zetaの長いおすすめ返信を全部読まなくても、**数字キーひ�
 
 ## 🛠️ コード
 
-```mermaid
-flowchart LR
-  A["🧩 拡張機能"] --> B["☁️ おすすめサーバー<br/>APIキーの保管<br/>回数制限"] --> C["✨ Claude<br/>Haiku 5.5"]
-  style A fill:#6d28d9,stroke:#6d28d9,color:#fff
-  style B fill:#db2777,stroke:#db2777,color:#fff
-  style C fill:#c2410c,stroke:#c2410c,color:#fff
-```
+<p align="center">
+  <img src="docs/flow.ja.png" width="1280" alt="拡張機能 → おすすめサーバー（APIキーの保管、回数制限） → Claude Haiku 5.5">
+</p>
 
 <details>
 <summary><b>ファイルごとの役割</b></summary>

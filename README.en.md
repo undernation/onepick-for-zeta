@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.en.png" width="1280" alt="OnePick for zeta: three long replies become three short names you pick with a number key">
+  <img src="docs/cover.en.png" width="1280" alt="OnePick for zeta: three long replies become three short names you pick with a number key">
 </p>
 
 <p align="center">
@@ -62,13 +62,9 @@ The extension's text is in Korean, and it works on the Korean version of zeta.
 
 ## 🛠️ Code
 
-```mermaid
-flowchart LR
-  A["🧩 Extension"] --> B["☁️ Suggestion server<br/>holds the API key<br/>limits usage"] --> C["✨ Claude<br/>Haiku 5.5"]
-  style A fill:#6d28d9,stroke:#6d28d9,color:#fff
-  style B fill:#db2777,stroke:#db2777,color:#fff
-  style C fill:#c2410c,stroke:#c2410c,color:#fff
-```
+<p align="center">
+  <img src="docs/flow.en.png" width="1280" alt="Extension → suggestion server (holds the API key, limits usage) → Claude Haiku 5.5">
+</p>
 
 <details>
 <summary><b>What each file does</b></summary>
