@@ -1,32 +1,42 @@
 <p align="center">
-  <img src="docs/banner.en.png" width="1280" alt="OnePick for zeta — 3 long replies → 3 short names with number keys">
+  <img src="docs/banner.en.png" width="1280" alt="OnePick for zeta: three long replies become three short names you pick with a number key">
 </p>
 
-<div align="center">
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-d0d7de?style=for-the-badge" alt="한국어"></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-6d28d9?style=for-the-badge" alt="English"></a> <a href="README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-d0d7de?style=for-the-badge" alt="日本語"></a>
+</p>
 
-[한국어](README.md) · **English** · [日本語](README.ja.md)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?logo=googlechrome&style=flat-square&logoColor=white" alt="Chrome Extension MV3">
+  <img src="https://img.shields.io/badge/JavaScript-no_build-E0A800?logo=javascript&style=flat-square&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/FastAPI-server-009688?logo=fastapi&style=flat-square&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Claude-Haiku_5.5-D97757?logo=claude&style=flat-square&logoColor=white" alt="Claude Haiku 5.5">
+  <img src="https://img.shields.io/badge/Docker-OCI-2496ED?logo=docker&style=flat-square&logoColor=white" alt="Docker">
+</p>
 
 A Chrome extension that lets you **pick a reply in zeta with one number key**, without reading every long suggestion.
 
-| Before | With OnePick |
+<p align="center">
+  <img src="docs/demo.en.gif" width="720" alt="Demo: three long replies become short names, and a number key inserts the full reply">
+  <br><sub>The real extension code running on a sample chat.</sub>
+</p>
+
+| ⚡ zeta suggestions (제타 추천) | ✨ AI suggestions (AI 추천) |
 | --- | --- |
-| ![Three long suggested replies to read](docs/before.png) | ![Three short names to choose from](docs/after.png) |
+| Shortens zeta's three suggested replies into short names. Picking one inserts the full original text. | The AI writes three new scenes that continue the chat. |
 
-<sub>The real extension code running on a sample chat.</sub>
+📄 [Project notes (PDF, Korean)](docs/guide.pdf): why I built it and what was hard
 
-[Project notes (PDF, Korean)](docs/guide.pdf): why I built it and what was hard
-
-## Install
+## 📦 Install
 
 1. Click **Code → Download ZIP** on this page and unzip the file.
 2. Open `chrome://extensions` in Chrome and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and choose the folder that contains `manifest.json`.
 
-No API key or other setup is needed.
+> [!TIP]
+> No API key or other setup is needed.
 
-## Run
+## 🎮 Run
 
 Sign in to [zeta](https://zeta-ai.io/ko) and open a chat room. If one was already open, reload the page.
 The extension's text is in Korean, and it works on the Korean version of zeta.
@@ -39,22 +49,29 @@ The extension's text is in Korean, and it works on the Korean version of zeta.
 | <kbd>4</kbd> | Get new AI suggestions |
 | <kbd>5</kbd> | Switch between zeta suggestions and AI suggestions |
 
-- **zeta suggestions (제타 추천)**: shortens zeta's three suggested replies into short names. Picking one inserts the full original text.
-- **AI suggestions (AI 추천)**: the AI writes three new scenes that continue the chat.
-- While you are typing your own message, number keys type numbers as usual.
-- Each new reply uses one of zeta's free suggestions. When they run out, the extension stops, so it never spends your Pieces (피스).
+> [!NOTE]
+> While you are typing your own message, number keys type numbers as usual.
 
-## Privacy
+> [!IMPORTANT]
+> Each new reply uses one of zeta's free suggestions. When they run out, the extension stops, so it never spends your Pieces (피스).
+
+## 🔒 Privacy
 
 - zeta suggestions send the three suggested replies, and AI suggestions send up to 20 recent messages, to the Anthropic API through the suggestion server.
 - The server does not store chats. To count daily usage, it keeps a scrambled form of your IP address for that day only.
 
-<details>
-<summary><b>Code</b></summary>
+## 🛠️ Code
 
-```text
-Extension → suggestion server (holds the API key, limits usage) → Claude Haiku 5.5
+```mermaid
+flowchart LR
+  A["🧩 Extension"] --> B["☁️ Suggestion server<br/>holds the API key · limits usage"] --> C["✨ Claude Haiku 5.5"]
+  style A fill:#6d28d9,stroke:#6d28d9,color:#fff
+  style B fill:#db2777,stroke:#db2777,color:#fff
+  style C fill:#c2410c,stroke:#c2410c,color:#fff
 ```
+
+<details>
+<summary><b>What each file does</b></summary>
 
 | File | What it does |
 | --- | --- |
