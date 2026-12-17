@@ -10,6 +10,8 @@ A Chrome extension that lets you **pick a reply in zeta with one number key**, w
 
 <sub>The real extension code running on a sample chat.</sub>
 
+[Project notes (PDF, Korean)](docs/guide.pdf): why I built it and what was hard
+
 ## Install
 
 1. Click **Code → Download ZIP** on this page and unzip the file.
